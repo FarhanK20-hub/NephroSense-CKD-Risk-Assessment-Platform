@@ -85,6 +85,7 @@ See `.env.example` in the root directory. Copy it to `frontend/.env` and update 
 ## Project structure
 ```text
 ckd-webapp/
+├── Archive/                    # Test patient CSV files for bulk upload validation
 ├── backend/
 │   ├── app.py                  # Main Flask API routing and error handling
 │   ├── ckd_best_model.pkl      # Serialized XGBoost model weights
@@ -102,6 +103,11 @@ ckd-webapp/
 │   │   ├── store/              # Zustand global state (useAppStore.js)
 │   │   └── utils/              # Dynamic guidance generator logic
 │   └── ...
+├── ml_pipeline/
+│   ├── ckd_pipeline.py         # Original XGBoost model training script
+│   ├── ckd_robustness.py       # Model evaluation script (noise injection/resilience)
+│   ├── eda_plots/              # Exploratory Data Analysis visualizations
+│   └── README.md               # Detailed explanation of the ML workflow
 └── README.md
 ```
 
