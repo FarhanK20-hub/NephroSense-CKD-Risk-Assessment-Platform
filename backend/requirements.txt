@@ -1,0 +1,29 @@
+# ==========================================
+# CORE WEB FRAMEWORK
+# ==========================================
+Flask==3.0.3                # Web framework for the API server
+Flask-Cors==4.0.0           # Handles Cross-Origin Resource Sharing for React frontend
+
+# ==========================================
+# MACHINE LEARNING & DATA
+# ==========================================
+pandas==2.2.2               # Data manipulation, used for parsing incoming CSV arrays
+numpy==1.26.4               # Numerical operations and array handling
+xgboost==2.0.3              # Core gradient boosting model for CKD risk prediction
+scikit-learn==1.4.2         # Used for the StandardScaler to normalize input features
+
+# ==========================================
+# EXPLAINABILITY
+# ==========================================
+shap==0.45.1                # TreeExplainer generates dynamic feature influence bars (top factors)
+numba==0.59.1               # Just-in-time compiler required by SHAP for performance
+
+# ==========================================
+# UTILITIES
+# ==========================================
+joblib==1.4.0               # Used to load the pre-trained .pkl model and scaler
+
+# ==========================================
+# PRODUCTION SERVER (Optional but recommended)
+# ==========================================
+# gunicorn==21.2.0          # WSGI HTTP Server for UNIX (uncomment for deployment)

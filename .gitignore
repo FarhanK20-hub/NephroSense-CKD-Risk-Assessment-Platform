@@ -1,0 +1,99 @@
+# WHAT IS INTENTIONALLY INCLUDED
+# .env.example - Template for environment variables (safe to commit)
+# ckd_best_model.pkl - The trained XGBoost model (needed for inference, under 100MB)
+# ckd_scaler.pkl - The feature scaler (needed for inference)
+
+# ==========================================
+# 1. Security & Secrets
+# ==========================================
+# Never commit actual environment variables or credentials
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+*.crt
+# Flask session / secret keys if stored locally
+secret_key.txt
+
+# ==========================================
+# 2. Node.js / Frontend Dependencies
+# ==========================================
+# Node modules are massive and generated dynamically via npm install
+frontend/node_modules/
+# NPM logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# 3. Python / Backend Dependencies
+# ==========================================
+# Virtual environments contain OS-specific binaries
+backend/venv/
+backend/env/
+.venv/
+env/
+# Python compiled bytecode (regenerated automatically)
+__pycache__/
+*.py[cod]
+*$py.class
+# Distribution / packaging
+backend/*.egg-info/
+.installed.cfg
+
+# ==========================================
+# 4. Build Output & Artifacts
+# ==========================================
+# Vite/React production build output
+frontend/dist/
+frontend/build/
+# Temporary build files
+frontend/.vite/
+
+# ==========================================
+# 5. Runtime Data & Logs
+# ==========================================
+# Local database files (SQLite, etc) - contains local state/PHI
+*.sqlite3
+*.db
+# App logs
+*.log
+backend/logs/
+
+# ==========================================
+# 6. IDE & OS Generated Files
+# ==========================================
+# macOS folder attributes
+.DS_Store
+.AppleDouble
+.LSOverride
+# Windows image thumbnails
+Thumbs.db
+ehthumbs.db
+# VS Code settings (often contain personal paths/themes)
+.vscode/
+# JetBrains IDEs (PyCharm, WebStorm)
+.idea/
+*.iml
+
+# ==========================================
+# 7. Testing & Coverage
+# ==========================================
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+frontend/coverage/
+
+# ==========================================
+# 8. Temporary Project Files
+# ==========================================
+# Test patient uploads / CSV files with potential PHI
+Archive/
+scratch/
+test_*.js
+test_*.cjs
+test_*.py
